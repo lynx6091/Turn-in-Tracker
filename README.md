@@ -1,4 +1,4 @@
-# # Turn-in Tracker
+# Turn-in Tracker
 
 A Python tool that tracks equipment through the turn-in process and automatically
 reconciles three data sources (an item list, the property book, and turn-in receipts)
