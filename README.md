@@ -1,4 +1,5 @@
 # Turn-in Tracker
+![tests](https://github.com/lynx6091/Turn-in-Tracker/actions/workflows/tests.yml/badge.svg)
 
 A Python tool that tracks equipment through the turn-in process and automatically
 reconciles three data sources (an item list, the property book, and turn-in receipts)
@@ -94,7 +95,7 @@ data/sample/                  generated CSV files
 
 ## Roadmap
 
-- [ ] Unit tests with pytest, run automatically by GitHub Actions
+- [x] Unit tests with pytest, run automatically by GitHub Actions
 - [ ] Streamlit dashboard
 - [ ] Status-change history (audit trail)
 
